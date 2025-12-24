@@ -1,0 +1,165 @@
+/* General Styles */
+body {
+    font-family: 'Arial', Times, serif, sans-serif;
+    font-size: larger;
+    background-color: #f8f1eb;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Header Styling */
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.nav {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+}
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* Home Page: Why Choose Us Section */
+.why-choose-us {
+    padding: 40px 20px;
+    background-color: #ffe0b3; /* Light yellow background */
+    text-align: center;
+}
+
+.why-choose-us ul {
+    list-style: none;
+    padding: 0;
+}
+
+.why-choose-us h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #6a1b9a;
+}
+
+/* Home Page: Feedback Section */
+.feedback-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+    padding: 30px;
+}
+
+.feedback-content img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+.feedback-content textarea {
+    font-size: 1rem;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.feedback-content .btn {
+    background-color: #6a1b9a;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.feedback-content .btn:hover {
+    background-color: #531b75;
+}
+
+/* Home and Menu: Section Styling */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Menu Page: Menu Section */
+.menu-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.menu-section h1 {
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    color: #6a1b9a;
+}
+
+.menu-categories {
+    margin-bottom: 50px;
+}
+
+.menu-categories h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: left;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.menu-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 200px;
+    text-align: center;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+.menu-item img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.menu-item h3 {
+    font-size: 1.2rem;
+    color: #333;
+    margin: 10px 0;
+}
+
+.menu-item p {
+    font-size: 1rem;
+    color: #6a1b9a;
+    margin: 0;
+}
+
+/* Footer Section */
+.footer {
+    color: #fff;
+    text-align: center;
+    background-color: #6a1b9a;
+    padding: 20px 0;
+    margin-top: 30px;
+}
